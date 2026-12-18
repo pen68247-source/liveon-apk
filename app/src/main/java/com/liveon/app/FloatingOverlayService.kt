@@ -463,8 +463,8 @@ class FloatingOverlayService : Service() {
                 MotionEvent.ACTION_MOVE -> {
                     val maxW = min(dp(420), screenW - dp(12))
                     val maxH = min(dp(500), screenH - dp(30))
-                    layoutParams.width = min(maxW, max(dp(190), rStartW + (event.rawX - rTouchX).toInt()))
-                    layoutParams.height = min(maxH, max(dp(135), rStartH + (event.rawY - rTouchY).toInt()))
+                    layoutParams.width = min(maxW, max(dp(160), rStartW + (event.rawX - rTouchX).toInt()))
+                    layoutParams.height = min(maxH, max(dp(105), rStartH + (event.rawY - rTouchY).toInt()))
                     windowManager.updateViewLayout(rootView, layoutParams)
                     true
                 }
